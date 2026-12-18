@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WatchFlow, votre application de suivi de films et séries.">
+<title>WatchFlow - Tous vos films. Toutes vos séries.</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --background: #0D0B14;
+    --purple: #7955FF;
+    --light-purple: #C081FF;
+    --muted: #B9B2C8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 24px 6%;
+    border-bottom: 1px solid #282235;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.accent {
+    color: var(--light-purple);
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(
+        ellipse at center,
+        #25183E 0%,
+        #0D0B14 70%
+    );
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+}
+
+h1 {
+    font-size: clamp(48px, 8vw, 76px);
+    letter-spacing: -3px;
+    margin: 15px 0 0;
+}
+
+.slogan {
+    font-size: clamp(20px, 4vw, 28px);
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.description {
+    max-width: 650px;
+    margin: 25px auto;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.status {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 1px solid var(--purple);
+    border-radius: 30px;
+    background: #211830;
+    color: var(--light-purple);
+}
+
+.features {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 24px 80px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    background: #171320;
+    border: 1px solid #30263F;
+    border-radius: 20px;
+    padding: 28px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--purple);
+}
+
+.card-icon {
+    font-size: 36px;
+}
+
+.card h3 {
+    color: var(--light-purple);
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.platforms {
+    text-align: center;
+    padding: 50px 20px;
+    background: #171320;
+}
+
+.platform {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 8px;
+    border: 1px solid #493763;
+    border-radius: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+a {
+    color: var(--light-purple);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Watch<span class="accent">Flow</span>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <svg class="logo" viewBox="0 0 150 150"
+         aria-label="Logo WatchFlow" role="img">
+
+        <defs>
+            <linearGradient id="gradient"
+                x1="0%" y1="100%"
+                x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#7955FF"/>
+                <stop offset="100%" stop-color="#C081FF"/>
+            </linearGradient>
+        </defs>
+
+        <circle cx="75" cy="75" r="55"
+            fill="none"
+            stroke="url(#gradient)"
+            stroke-width="9"
+            stroke-linecap="round"
+            stroke-dasharray="307 39"
+            transform="rotate(-35 75 75)"/>
+
+        <path d="M58 45 L58 105 L108 75 Z"
+            fill="url(#gradient)"/>
+
+    </svg>
+
+    <h1>Watch<span class="accent">Flow</span></h1>
+
+    <p class="slogan">
+        Tous vos films. Toutes vos séries.
+    </p>
+
+    <p class="description">
+        Découvrez votre futur compagnon cinéma et séries.
+        Retrouvez vos favoris, organisez vos visionnages
+        et ne manquez plus les prochaines sorties.
+    </p>
+
+    <span class="status">
+        Application en cours de développement
+    </span>
+
+</section>
+
+<section class="features">
+
+    <h2>Votre univers cinéma et séries</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>Films et séries</h3>
+            <p>Découvrez les tendances, les nouveautés
+            et vos prochains coups de cœur.</p>
+        </article>
+
+        <article class="card">
+            <div class="card-icon">🔖</div>
+            <h3>Votre liste personnelle</h3>
+            <p>Organisez les films et séries que vous
+            souhaitez regarder.</p>
+        </article>
+
+        <article class="card">
+            <div class="card-icon">📺</div>
+            <h3>Suivi des épisodes</h3>
+            <p>Retrouvez votre progression dans
+            chaque série et chaque saison.</p>
+        </article>
+
+        <article class="card">
+            <div class="card-icon">📅</div>
+            <h3>Calendrier des sorties</h3>
+            <p>Consultez les prochaines sorties
+            de films et de séries.</p>
+        </article>
+
+        <article class="card">
+            <div class="card-icon">🔔</div>
+            <h3>Notifications</h3>
+            <p>Recevez des alertes pour les
+            nouveautés que vous attendez.</p>
+        </article>
+
+        <article class="card">
+            <div class="card-icon">⭐</div>
+            <h3>Favoris et évaluations</h3>
+            <p>Retrouvez et évaluez vos films
+            et séries préférés.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="platforms">
+
+    <h2>Prochainement sur vos smartphones</h2>
+
+    <div class="platform">Android</div>
+    <div class="platform">iOS</div>
+
+    <p class="description">
+        WatchFlow est actuellement en développement.
+        Les fonctionnalités présentées sont prévues
+        pour les futures versions.
+    </p>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>© 2026 WatchFlow — Tous droits réservés.</p>
+
+    <p>
+        Intégration des données
+        <a href="https://www.themoviedb.org/">TMDB</a>
+        prévue.
+    </p>
+
+    <p>
+        WatchFlow est une application de découverte
+        et de suivi, et non un service de streaming.
+    </p>
+
+</footer>
+
+</body>
+</html>
